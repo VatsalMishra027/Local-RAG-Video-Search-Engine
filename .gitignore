@@ -1,0 +1,8 @@
+__pycache__/
+.vscode/
+audios/
+jsons/
+videos/
+embeddings.joblib
+prompt.txt
+response.txt
